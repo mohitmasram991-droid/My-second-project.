@@ -1,13 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HealthVoice AI</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthVoice AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f0f7f7;
+ color:#173b40;
+}
+header{
+ background:#087f8c;
+ color:white;
+ padding:25px 15px;
+ text-align:center;
+}
+header h1{margin:0;font-size:28px}
+header p{margin-bottom:0}
+main{max-width:700px;margin:25px auto;padding:15px}
+.welcome{
+ background:white;padding:22px;border-radius:16px;
+ box-shadow:0 3px 12px #0001;
+}
+h2{color:#087f8c}
+.grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:14px;margin-top:18px;
+}
+.item{
+ background:white;padding:22px 12px;
+ text-align:center;border-radius:14px;
+ box-shadow:0 3px 12px #0001;
+}
+.item span{font-size:35px}
+.item h3{margin-bottom:5px}
+.item p{font-size:13px;color:#667}
+button{
+ background:#087f8c;color:white;
+ border:0;padding:13px 20px;
+ border-radius:9px;cursor:pointer;
+}
+footer{text-align:center;padding:25px;color:#667}
+</style>
 </head>
 <body>
-  <h1>🏥 HealthVoice AI</h1>
-  <h2>Your Voice. Your Health. Your Care.</h2>
-  <p>Welcome to our healthcare assistant.</p>
+<header>
+<h1>🏥 HealthVoice AI</h1>
+<p>Your Voice. Your Health. Your Care.</p>
+</header>
+<main>
+<div class="welcome">
+<h2>Welcome to HealthVoice AI!</h2>
+<p>Your smart healthcare information assistant.</p>
+<p>Healthcare information made simple and accessible.</p>
+</div>
+<div class="grid">
+<div class="item">
+<span>🎙️</span>
+<h3>Voice Assistant</h3>
+<p>Talk to your health assistant</p>
+</div>
+<div class="item">
+<span>🩺</span>
+<h3>Medical ID</h3>
+<p>Your medical information</p>
+</div>
+<div class="item">
+<span>🚑</span>
+<h3>Emergency</h3>
+<p>Emergency assistance</p>
+</div>
+<div class="item">
+<span>🏥</span>
+<h3>Find Hospital</h3>
+<p>Search nearby hospitals</p>
+</div>
+</div>
+</main>
+<footer>
+HealthVoice AI © 2026
+</footer>
 </body>
 </html>
